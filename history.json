@@ -1,0 +1,328 @@
+{
+  "prices": {
+    "NTE|lisbonne|2": [
+      47
+    ],
+    "NTE|barcelone|2": [
+      61
+    ],
+    "NTE|porto|2": [
+      41
+    ],
+    "NTE|dublin|2": [
+      56
+    ],
+    "NTE|londres|2": [
+      37
+    ],
+    "NTE|milan|2": [
+      47
+    ],
+    "NTE|rome|2": [
+      61
+    ],
+    "NTE|naples|2": [
+      58
+    ],
+    "NTE|séville|2": [
+      50
+    ],
+    "NTE|athènes|2": [
+      201
+    ],
+    "NTE|paris|2": [
+      141
+    ],
+    "NTE|amsterdam|2": [
+      232
+    ],
+    "NTE|venise|2": [
+      68
+    ],
+    "NTE|berlin|2": [
+      121
+    ],
+    "NTE|florence|2": [
+      64
+    ],
+    "NTE|prague|2": [
+      64
+    ],
+    "NTE|madrid|2": [
+      64
+    ],
+    "NTE|istanbul|2": [
+      145
+    ],
+    "NTE|vienne|2": [
+      206
+    ],
+    "NTE|budapest|2": [
+      100
+    ],
+    "NTE|archipel de santorin|2": [
+      289
+    ],
+    "NTE|dubrovnik|2": [
+      117
+    ],
+    "NTE|munich|2": [
+      243
+    ],
+    "NTE|nice|2": [
+      64
+    ],
+    "NTE|zurich|2": [
+      170
+    ],
+    "NTE|manchester|2": [
+      56
+    ],
+    "NTE|palma|2": [
+      51
+    ],
+    "NTE|valence|2": [
+      43
+    ],
+    "NTE|cracovie|2": [
+      213
+    ],
+    "NTE|salzbourg|2": [
+      267
+    ],
+    "NTE|grenade|2": [
+      71
+    ],
+    "NTE|francfort-sur-le-main|2": [
+      251
+    ],
+    "NTE|split|2": [
+      188
+    ],
+    "NTE|marseille|2": [
+      39
+    ],
+    "NTE|ljubljana|2": [
+      165
+    ],
+    "NTE|bristol|2": [
+      274
+    ],
+    "NTE|bath|2": [
+      274
+    ],
+    "NTE|varsovie|2": [
+      262
+    ],
+    "NTE|cork|2": [
+      266
+    ],
+    "NTE|faro|2": [
+      62
+    ],
+    "CDG,ORY,BVA|londres|3": [
+      64
+    ],
+    "CDG,ORY,BVA|rome|3": [
+      88
+    ],
+    "CDG,ORY,BVA|barcelone|3": [
+      55
+    ],
+    "CDG,ORY,BVA|amsterdam|3": [
+      188
+    ],
+    "CDG,ORY,BVA|venise|3": [
+      69
+    ],
+    "CDG,ORY,BVA|lisbonne|3": [
+      61
+    ],
+    "CDG,ORY,BVA|berlin|3": [
+      69
+    ],
+    "CDG,ORY,BVA|florence|3": [
+      109
+    ],
+    "CDG,ORY,BVA|prague|3": [
+      135
+    ],
+    "CDG,ORY,BVA|madrid|3": [
+      93
+    ],
+    "CDG,ORY,BVA|athènes|3": [
+      143
+    ],
+    "CDG,ORY,BVA|istanbul|3": [
+      156
+    ],
+    "CDG,ORY,BVA|vienne|3": [
+      115
+    ],
+    "CDG,ORY,BVA|budapest|3": [
+      62
+    ],
+    "CDG,ORY,BVA|archipel de santorin|3": [
+      246
+    ],
+    "CDG,ORY,BVA|dublin|3": [
+      47
+    ],
+    "CDG,ORY,BVA|milan|3": [
+      39
+    ],
+    "CDG,ORY,BVA|dubrovnik|3": [
+      200
+    ],
+    "CDG,ORY,BVA|munich|3": [
+      166
+    ],
+    "CDG,ORY,BVA|porto|3": [
+      69
+    ],
+    "CDG,ORY,BVA|séville|3": [
+      85
+    ],
+    "CDG,ORY,BVA|mykonos|3": [
+      225
+    ],
+    "CDG,ORY,BVA|zurich|3": [
+      139
+    ],
+    "CDG,ORY,BVA|naples|3": [
+      60
+    ],
+    "CDG,ORY,BVA|manchester|3": [
+      44
+    ],
+    "CDG,ORY,BVA|bordeaux|3": [
+      122
+    ],
+    "CDG,ORY,BVA|valence|3": [
+      114
+    ],
+    "CDG,ORY,BVA|cracovie|3": [
+      61
+    ],
+    "CDG,ORY,BVA|nice|3": [
+      67
+    ],
+    "CDG,ORY,BVA|hambourg|3": [
+      121
+    ],
+    "CDG,ORY,BVA|grenade|3": [
+      176
+    ],
+    "CDG,ORY,BVA|francfort-sur-le-main|3": [
+      142
+    ],
+    "CDG,ORY,BVA|split|3": [
+      98
+    ],
+    "CDG,ORY,BVA|marseille|3": [
+      108
+    ],
+    "CDG,ORY,BVA|ljubljana|3": [
+      159
+    ],
+    "CDG,ORY,BVA|bristol|3": [
+      67
+    ],
+    "CDG,ORY,BVA|bath|3": [
+      67
+    ],
+    "CDG,ORY,BVA|varsovie|3": [
+      120
+    ],
+    "CDG,ORY,BVA|antalya|3": [
+      183
+    ],
+    "CDG,ORY,BVA|cork|3": [
+      150
+    ],
+    "CDG,ORY,BVA|faro|3": [
+      54
+    ],
+    "CDG,ORY,BVA|brașov|3": [
+      55
+    ],
+    "CDG,ORY,BVA|comté de kerry|3": [
+      39
+    ],
+    "CDG,ORY,BVA|chișinău|3": [
+      175
+    ],
+    "CDG,ORY|aéroport international de dubaï|2": [
+      268,
+      351,
+      502
+    ]
+  },
+  "alerted": {
+    "NTE|lisbonne|2027-01-24|2027-01-31": 47,
+    "NTE|barcelone|2027-05-23|2027-05-29": 61,
+    "NTE|porto|2027-01-11|2027-01-18": 41,
+    "NTE|dublin|2027-02-14|2027-02-21": 56,
+    "NTE|londres|2027-01-24|2027-02-01": 37,
+    "NTE|milan|2027-02-08|2027-02-17": 47,
+    "NTE|rome|2027-01-24|2027-02-01": 61,
+    "NTE|naples|2027-05-13|2027-05-20": 58,
+    "NTE|séville|2027-01-01|2027-01-08": 50,
+    "NTE|venise|2027-05-02|2027-05-08": 68,
+    "NTE|florence|2027-05-30|2027-06-08": 64,
+    "NTE|prague|2027-05-03|2027-05-12": 64,
+    "NTE|madrid|2027-05-20|2027-05-26": 64,
+    "NTE|budapest|2027-01-15|2027-01-22": 100,
+    "NTE|nice|2027-04-05|2027-04-11": 64,
+    "NTE|manchester|2027-04-02|2027-04-11": 56,
+    "NTE|palma|2027-04-29|2027-05-06": 51,
+    "NTE|valence|2027-01-28|2027-02-04": 43,
+    "NTE|grenade|2026-12-13|2026-12-20": 71,
+    "NTE|marseille|2027-01-07|2027-01-14": 39,
+    "NTE|faro|2027-05-24|2027-06-01": 62,
+    "CDG,ORY,BVA|londres|2027-02-11|2027-02-24": 64,
+    "CDG,ORY,BVA|rome|2026-12-06|2026-12-19": 88,
+    "CDG,ORY,BVA|barcelone|2027-03-18|2027-03-31": 55,
+    "CDG,ORY,BVA|amsterdam|2026-12-11|2026-12-27": 188,
+    "CDG,ORY,BVA|venise|2027-01-15|2027-01-29": 69,
+    "CDG,ORY,BVA|lisbonne|2027-01-07|2027-01-20": 61,
+    "CDG,ORY,BVA|berlin|2027-01-09|2027-01-22": 69,
+    "CDG,ORY,BVA|florence|2026-12-06|2026-12-19": 109,
+    "CDG,ORY,BVA|prague|2027-01-23|2027-02-05": 135,
+    "CDG,ORY,BVA|madrid|2027-01-14|2027-01-28": 93,
+    "CDG,ORY,BVA|athènes|2027-01-22|2027-02-07": 143,
+    "CDG,ORY,BVA|istanbul|2027-01-22|2027-02-05": 156,
+    "CDG,ORY,BVA|vienne|2026-12-06|2026-12-19": 115,
+    "CDG,ORY,BVA|budapest|2027-01-24|2027-02-08": 62,
+    "CDG,ORY,BVA|archipel de santorin|2027-01-22|2027-02-06": 246,
+    "CDG,ORY,BVA|dublin|2026-12-24|2027-01-08": 47,
+    "CDG,ORY,BVA|milan|2027-01-16|2027-01-31": 39,
+    "CDG,ORY,BVA|dubrovnik|2027-05-16|2027-06-01": 200,
+    "CDG,ORY,BVA|munich|2027-03-11|2027-03-27": 166,
+    "CDG,ORY,BVA|porto|2027-01-01|2027-01-14": 69,
+    "CDG,ORY,BVA|séville|2027-01-01|2027-01-15": 85,
+    "CDG,ORY,BVA|mykonos|2027-05-31|2027-06-15": 225,
+    "CDG,ORY,BVA|zurich|2026-12-06|2026-12-19": 139,
+    "CDG,ORY,BVA|naples|2027-01-01|2027-01-17": 60,
+    "CDG,ORY,BVA|manchester|2026-12-18|2027-01-01": 44,
+    "CDG,ORY,BVA|bordeaux|2026-12-25|2027-01-07": 122,
+    "CDG,ORY,BVA|valence|2027-02-18|2027-03-05": 114,
+    "CDG,ORY,BVA|cracovie|2027-01-17|2027-02-01": 61,
+    "CDG,ORY,BVA|nice|2027-01-24|2027-02-07": 67,
+    "CDG,ORY,BVA|hambourg|2027-02-04|2027-02-18": 121,
+    "CDG,ORY,BVA|grenade|2027-02-28|2027-03-13": 176,
+    "CDG,ORY,BVA|francfort-sur-le-main|2026-12-06|2026-12-20": 142,
+    "CDG,ORY,BVA|split|2027-05-08|2027-05-22": 98,
+    "CDG,ORY,BVA|marseille|2027-01-07|2027-01-20": 108,
+    "CDG,ORY,BVA|ljubljana|2027-01-07|2027-01-20": 159,
+    "CDG,ORY,BVA|bristol|2026-12-10|2026-12-24": 67,
+    "CDG,ORY,BVA|bath|2027-02-11|2027-02-24": 67,
+    "CDG,ORY,BVA|varsovie|2027-01-01|2027-01-14": 120,
+    "CDG,ORY,BVA|antalya|2027-01-18|2027-02-03": 183,
+    "CDG,ORY,BVA|cork|2027-02-13|2027-02-27": 150,
+    "CDG,ORY,BVA|faro|2027-01-14|2027-01-28": 54,
+    "CDG,ORY,BVA|brașov|2027-01-23|2027-02-06": 55,
+    "CDG,ORY,BVA|comté de kerry|2027-02-07|2027-02-23": 39,
+    "CDG,ORY,BVA|chișinău|2027-05-30|2027-06-12": 175
+  }
+}
